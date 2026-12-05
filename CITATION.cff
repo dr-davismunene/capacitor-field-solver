@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Capacitor Field Solver"
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/dr-davismunene/capacitor-field-solver"
+authors:
+  - family-names: Munene
+    given-names: Davis
+    email: davismunenem@gmail.com
